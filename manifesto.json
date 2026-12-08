@@ -1,0 +1,16 @@
+{
+  "dados": {
+    "canais": {
+      "teste": {
+        "versao": "0.9.0",
+        "canal": "teste",
+        "url": "https://github.com/tarlisodoria/doria-pdv-releases/releases/download/v0.9.0/DoriaPDV-Setup-0.9.0.exe",
+        "sha256": "d8c8d8dc43d3376028e0dd5b2260df9a4f0b856f765eb756b5500d9aec084367",
+        "tamanho": 31354932,
+        "notas": "Primeira versão com atualização automática.\n\n- O sistema avisa quando sai uma versão nova e baixa sozinho.\n- Antes de instalar, a tela mostra o que precisa ser fechado.\n- Durante a instalação, todos os caixas mostram que está atualizando e voltam sozinhos.",
+        "publicada_em": "2026-12-08T17:36:00+00:00"
+      }
+    }
+  },
+  "assinatura": "uVXeAKkjZl/p3ht+Dj1tgjJP6guQSBprTVX+h3kA2q3FPGNlZojQYPFQP4xqXcw5XkWhAOTpzEvg4lo8VSAqDw=="
+}
