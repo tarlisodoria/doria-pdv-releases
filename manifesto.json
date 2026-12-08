@@ -2,15 +2,28 @@
   "dados": {
     "canais": {
       "teste": {
-        "versao": "0.9.4",
+        "versao": "0.9.5",
         "canal": "teste",
-        "url": "https://github.com/tarlisodoria/doria-pdv-releases/releases/download/v0.9.4/DoriaPDV-Setup-0.9.4.exe",
-        "sha256": "9d827445e0c4cc56633dc63fdd8be4b2380772970bea0e0ef7ca7e9f545a50b3",
-        "tamanho": 31361816,
-        "notas": "Ajustes antes do piloto:\n\n- Se uma versão nova der problema e o sistema voltar sozinho para a anterior, aquela versão não é oferecida de novo neste computador. A tela de Atualização mostra que ela foi ignorada.\n- A confirmação antes de instalar diz quanto tempo leva: normalmente 1 minuto, no máximo 5 se algo der errado.\n- O canal Teste não aparece mais para a loja. Só Estável e Piloto.",
-        "publicada_em": "2026-12-08T23:35:57+00:00"
+        "url": "https://github.com/tarlisodoria/doria-pdv-releases/releases/download/v0.9.5/DoriaPDV-Setup-0.9.5.exe",
+        "sha256": "7856a2dd02a14c6f17a80204bd5f475ff0cc4603c13b4136fa8f9e327b293bd7",
+        "tamanho": 31359906,
+        "notas": "Versão de teste quebrada de propósito, para conferir a volta automática. Não instalar fora do canal teste.",
+        "publicada_em": "2026-12-08T23:46:32+00:00"
       }
+    },
+    "historico": {
+      "teste": [
+        {
+          "versao": "0.9.4",
+          "canal": "teste",
+          "url": "https://github.com/tarlisodoria/doria-pdv-releases/releases/download/v0.9.4/DoriaPDV-Setup-0.9.4.exe",
+          "sha256": "9d827445e0c4cc56633dc63fdd8be4b2380772970bea0e0ef7ca7e9f545a50b3",
+          "tamanho": 31361816,
+          "notas": "Ajustes antes do piloto:\n\n- Se uma versão nova der problema e o sistema voltar sozinho para a anterior, aquela versão não é oferecida de novo neste computador. A tela de Atualização mostra que ela foi ignorada.\n- A confirmação antes de instalar diz quanto tempo leva: normalmente 1 minuto, no máximo 5 se algo der errado.\n- O canal Teste não aparece mais para a loja. Só Estável e Piloto.",
+          "publicada_em": "2026-12-08T23:35:57+00:00"
+        }
+      ]
     }
   },
-  "assinatura": "jTrXOu7nOfSVp5iST/19MY3a8U6aqukTiva+rLjXsAD7Tw6x7bSSJQ+6gBvEbwTifGbuNbmsrObU3jqOoisFCQ=="
+  "assinatura": "LNYfc9ltP6bCFPTGzhOlowo56uDfqb+tGVmLRyLs6ck85tDakBG5Qz2FjZNs7HWzrqFqv+LAXEqn13tmMfVpDA=="
 }
