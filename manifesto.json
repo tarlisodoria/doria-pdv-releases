@@ -2,15 +2,15 @@
   "dados": {
     "canais": {
       "teste": {
-        "versao": "0.9.0",
+        "versao": "0.9.1",
         "canal": "teste",
-        "url": "https://github.com/tarlisodoria/doria-pdv-releases/releases/download/v0.9.0/DoriaPDV-Setup-0.9.0.exe",
-        "sha256": "d8c8d8dc43d3376028e0dd5b2260df9a4f0b856f765eb756b5500d9aec084367",
-        "tamanho": 31354932,
-        "notas": "Primeira versão com atualização automática.\n\n- O sistema avisa quando sai uma versão nova e baixa sozinho.\n- Antes de instalar, a tela mostra o que precisa ser fechado.\n- Durante a instalação, todos os caixas mostram que está atualizando e voltam sozinhos.",
-        "publicada_em": "2026-12-08T17:36:00+00:00"
+        "url": "https://github.com/tarlisodoria/doria-pdv-releases/releases/download/v0.9.1/DoriaPDV-Setup-0.9.1.exe",
+        "sha256": "9a4bc9fe50fb73ca6f9384f55b99a2e7125863fe2dbcb8624a88c06369773b62",
+        "tamanho": 31346716,
+        "notas": "Ajustes pedidos depois da primeira semana.\n\n- A faixa de versão nova aparece no topo das telas do dono.\n- O resultado da atualização aparece uma vez, com o que mudou.",
+        "publicada_em": "2026-12-08T18:35:08+00:00"
       }
     }
   },
-  "assinatura": "uVXeAKkjZl/p3ht+Dj1tgjJP6guQSBprTVX+h3kA2q3FPGNlZojQYPFQP4xqXcw5XkWhAOTpzEvg4lo8VSAqDw=="
+  "assinatura": "9PSyXwpJ5Q2s3cwsVkaMfXsclJsC88B/CKCZg8ut5Bs43/JIxuDn1dETxKPrZBxFPo50QfgZw6XUBWMmcPNPCg=="
 }
