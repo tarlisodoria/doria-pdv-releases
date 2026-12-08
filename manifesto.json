@@ -2,15 +2,15 @@
   "dados": {
     "canais": {
       "teste": {
-        "versao": "0.9.2",
+        "versao": "0.9.3",
         "canal": "teste",
-        "url": "https://github.com/tarlisodoria/doria-pdv-releases/releases/download/v0.9.2/DoriaPDV-Setup-0.9.2.exe",
-        "sha256": "747ae5d750f66ab21fced3a383f1481d32e24c5f5450adaab714430e5fcd44ce",
-        "tamanho": 31349756,
-        "notas": "Correção da atualização.\n\n- Depois de atualizar, as telas saem sozinhas do aviso de atualização assim que o sistema volta.",
-        "publicada_em": "2026-12-08T20:51:27+00:00"
+        "url": "https://github.com/tarlisodoria/doria-pdv-releases/releases/download/v0.9.3/DoriaPDV-Setup-0.9.3.exe",
+        "sha256": "f08050902145d20d9d85467fbc9971214d52350f2056dd95c9d286805f17af21",
+        "tamanho": 31355671,
+        "notas": "Versão de teste com erro de propósito na atualização do banco.\n\nServe para conferir que o sistema volta sozinho para a versão anterior sem perder nada.",
+        "publicada_em": "2026-12-08T21:04:25+00:00"
       }
     }
   },
-  "assinatura": "caWXcN82qMFlXMIG6b06wh87yVZdyVvuarquZyfhoSS878WcSdxqvMyTiualTtJqR6AH/lUIgRWLuDI/U8kLCQ=="
+  "assinatura": "u483jqgcuvJS8wiiD91VE80IHFxSio+wu8GoRIiue1RDG4x8SW5/xW69k5KfqKcIY8zkuKmoo4nEJi16RGOzBA=="
 }
