@@ -1,16 +1,6 @@
 {
   "dados": {
-    "canais": {
-      "teste": {
-        "versao": "0.9.3",
-        "canal": "teste",
-        "url": "https://github.com/tarlisodoria/doria-pdv-releases/releases/download/v0.9.3/DoriaPDV-Setup-0.9.3.exe",
-        "sha256": "f08050902145d20d9d85467fbc9971214d52350f2056dd95c9d286805f17af21",
-        "tamanho": 31355671,
-        "notas": "Versão de teste com erro de propósito na atualização do banco.\n\nServe para conferir que o sistema volta sozinho para a versão anterior sem perder nada.",
-        "publicada_em": "2026-12-08T21:04:25+00:00"
-      }
-    }
+    "canais": {}
   },
-  "assinatura": "u483jqgcuvJS8wiiD91VE80IHFxSio+wu8GoRIiue1RDG4x8SW5/xW69k5KfqKcIY8zkuKmoo4nEJi16RGOzBA=="
+  "assinatura": "nAvAKoOmtAZdnASJYoo6j83sDv2nXqbG8A3RkSLZwnX9cx2oP1a0e+WCvY48+czkYPoX7eqoexnD4TGMqadxAQ=="
 }
